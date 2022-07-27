@@ -16,7 +16,7 @@ The content of this created using https://asciidoc.org/[AsciiDoc] with a "best e
 The following articles provide background rationale and guidance for the creation, publication and maintenance of the SDPi supplement ...
 
 Why AsciiDoc vs. Word vs. Markdown?  (RI+MC+RR) +
-https://github.com/IHE/sdpi-fhir/wiki/Tooling-for-AsciiDoc-based-Specifications[Tooling for AsciiDoc-based Specifications] +
+https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc based SDPi Supplement Content] +
 SDPi file organization scheme +
 IHE Technical Framework organization in AsciiDoc +
 Publishing content to HTML and PDF +
