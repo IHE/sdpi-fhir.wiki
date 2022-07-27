@@ -1,4 +1,3 @@
-= IHE SDPi Supplement
 
 The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (DEV) Technical Framework (TF):
 
