@@ -11,5 +11,5 @@ For general and extensive program information (including presentations, meeting 
 *Articles & Collections*
 
 * Organization of the sdpi-fhir repository
-* IHE SDPi Supplement 
+* https://github.com/IHE/sdpi-fhir/wiki/IHE-SDPi-Supplement[IHE SDPi Supplement] 
 
