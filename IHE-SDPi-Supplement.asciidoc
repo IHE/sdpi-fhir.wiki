@@ -7,6 +7,11 @@ The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (
 . *SDPi-A* for *_Alerting_* support, notifying clinicians and other personally of advisories that require attention
 . *SDPixC* for *_External Control_* of devices which provide device-specific services (such as triggering a blood pressure reading)
 
+The relationship of these profiles to other "foundational" standards is illustrated by the following diagram:
+
+image::https://user-images.githubusercontent.com/6361944/181347995-2462723f-0ea4-460f-ba3b-58604c4d3606.png[,500,]
+
+{empty} +
 The content of this created using https://asciidoc.org/[AsciiDoc] with a "best effort" alignment to with the https://github.com/IHE/publications/wiki[IHE/publications] current process and technical / toolchain approach. 
 
 The following articles provide background rationale and guidance for the creation, publication and maintenance of the SDPi supplement ...
