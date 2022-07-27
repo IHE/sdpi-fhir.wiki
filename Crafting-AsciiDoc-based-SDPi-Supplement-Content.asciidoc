@@ -1,21 +1,21 @@
-= Word, markdown, ... AsciiDoc?
+== Word, markdown, ... AsciiDoc?
 
 TODO:  migrate rationale content from slide deck + ref slides in repo somewhere 
 
-= Getting Started with AsciiDoc
+== Getting Started with AsciiDoc
 
 TODO:  Add basic references + link to some examples 
 
-= Toolchain:  Authoring AsciiDoc-based Content 
+== Toolchain:  Authoring AsciiDoc-based Content 
 
 TODO:  Capture (subsections) github  support + IntelliJ / AsciiDoctor / PlantUML etc.
 
-= Toolchain:  Word-based Content Crafting
+== Toolchain:  Word-based Content Crafting
 
 TODO:  Capture use of Pandoc for conversion from Word to AsciiDoc and then "hand" integration into repo 
 
-= Toolchain:  Working with github repo branches 
+== Toolchain:  Working with github repo branches 
 
 TODO:  Add how to branch - push - pull request - review - merge
 
-= TBD ... 
+== TBD ... 
