@@ -1,0 +1,21 @@
+= IHE SDPi Supplement
+
+The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (DEV) Technical Framework (TF):
+
+. *SDPi-P* for *_Plug-and-trust Interoperability_* device-to-device across a Web Services infrastructure 
+. *SDPi-R* for *_Reporting_* content from devices, including physiological and therapeutic medical data
+. *SDPi-A* for *_Alerting_* support, notifying clinicians and other personally of advisories that require attention
+. *SDPixC* for *_External Control_* of devices which provide device-specific services (such as triggering a blood pressure reading)
+
+The content of this created using https://asciidoc.org/[AsciiDoc] with a "best effort" alignment to with the https://github.com/IHE/publications/wiki[IHE/publications] current process and technical / toolchain approach. 
+
+The following articles provide background rationale and guidance for the creation, publication and maintenance of the SDPi supplement ...
+
+Why AsciiDoc vs. Word vs. Markdown?  (RI+MC+RR)
+Tooling for AsciiDoc-based Specifications
+SDPi file organization scheme
+IHE Technical Framework organization in AsciiDoc
+Publishing content to HTML and PDF
+Support for "Requirements Interoperability"
+
+
