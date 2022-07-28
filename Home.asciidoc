@@ -11,7 +11,7 @@ ____
 
 The articles below help navigate the repository sections, their purpose, content and development guidance.
 
-For general and extensive program information (including presentations, meeting notes, "Topics of Interest", see the https://confluence.hl7.org/x/aojGBg[Gemini SES+MDI Library] and other pages listed on the navigation pane on the left side of the screen.
+For general and extensive program information (including presentations, meeting notes, "Topics of Interest"), see the https://confluence.hl7.org/x/aojGBg[Gemini SES+MDI Library] and other pages listed on the navigation pane on the left side of the screen.
 
 *Articles & Collections*
 
