@@ -2,7 +2,12 @@
 
 This sdpi-fhir repository contains artifacts developed as part of the joint HL7-IHE Gemini SES+MDI Project - *Safe, Effective & Secure Medical Device Interoperability!*
 
-The core standards being leveraged include ISO/IEEE 11073 Service-oriented Device Connectivity (*SDC*) family + HL7 V2 and *FHIR* implementation guides and profiles.   The IHE Service-oriented Device Point-of-care Interoperability (*SDPi*) profile integrates and "profiles" these standards to achieve the goal of SES+MDI:  _An ecosystem of plug-and-trust products_.  
+The core standards being leveraged include ISO/IEEE 11073 Service-oriented Device Connectivity (*SDC*) family + HL7 V2 and *FHIR* implementation guides and profiles.   The IHE Service-oriented Device Point-of-care Interoperability (*SDPi*) profile integrates and "profiles" these standards to achieve the goal of SES+MDI:
+
+[,,indent=5]
+____
+*_A robust international ecosystem of open standards-based interoperable plug-and-trust medical device and health software products_*  
+____
 
 The articles below help navigate the repository sections, their purpose, content and development guidance.
 
