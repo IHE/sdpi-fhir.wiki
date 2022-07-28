@@ -2,4 +2,5 @@
 
 * https://github.com/IHE/sdpi-fhir/wiki[Home]
 * https://github.com/IHE/sdpi-fhir/wiki/IHE-SDPi-Supplement[IHE SDPi Supplement]
+** https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content]
 
