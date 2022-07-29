@@ -20,7 +20,7 @@ The following articles provide background rationale and guidance for the creatio
 * IHE Technical Framework organization in AsciiDoc +
 * Support for "Requirements Interoperability" +
 * Publishing content to HTML and PDF +
-* ... +
+* ... additional topics? And some additional topics here+
 
 
 
