@@ -1,21 +1,169 @@
-== Word, markdown, ... AsciiDoc?
+= Crafting AsciiDoc-based SDPi Supplement Content
+:toc: right
 
-TODO:  migrate rationale content from slide deck + ref slides in repo somewhere 
+== Word, markdown, ... AsciiDoc?
+Or ... _Why AsciiDoc?_  And ... _What IS AsciiDoc anyway?!_
+
+Traditionally, IHE technical framework (TF) specifications have been document-based using Word.  Recently, though, efforts have been made to align IHE specification content and publication with what is used for HL7 FHIR, namely markdown content that is published as HTML. For example, see the https://profiles.ihe.net/ITI/[IHE ITI Technical Framework web pages on profiles.ihe.net].  So the transition from Word to markdown for all future HL7 and IHE technical specifications is well under way!
+
+In pushing for an SDPi 1.0 specification "document", the question for the Gemini SES+MDI group is whether to make the transition now from Word to markdown (especially given that the Word document is already over 200 pages, though most of that is outline and scoping content) OR stay with Word and transition at a later date?
+
+Consider also one of the unique aspects of the Gemini SES+MDI program, namely the goal to realize specifications that fully support RI+MC+RR (Requirements Interoperability + Model Centric + Regulatory (submission) Ready).  Though a detailed treatment of these is beyond this article, it has become clear that pursuing these three represents a new level of value for all stakeholders, especially product developers, and given the nature of the systems envisaged by SDPi - an ecosystem of plug-and-trust medical technology products - they can be seen as required enablers to establish the mutual confidence needed to realize genuine SES+MDI.
+
+With that, a Word-based approach was going to use constructs such as styles + bookmarks + links/references to "hack" in support for RI.  Any decision to migrate to markdown specifications would also require providing a mechanism to integrate RI and move toward MC (e.g., formal MBSE / UML support) content.
+
+Given that some Gemini program participants have standardized on the use of AsciiDoc for all their company-internal documentation, that too was placed on the table for consideration.  Again, aligning the technologies and tooling used for standards specification with what is in general use in the companies advancing those standards, provides additional value and reduces inefficiencies.
+
+Based on these three options - Word, markdown, AsciiDoc - the Gemini SDC+MDI group chose to go with AsciiDoc for the following reasons:
+
+.  *_Word is a short term “hack” at best …_*
+** IHE has already moved from Word to markdown & HTML publication
+.  *_Markdown was created for simple commenting and on-line content –_*
+**  Publication in PDF and HTML works but support for RI+MC+RR … not so much
+.  *_AsciiDoc provides the best approach today for advancing to RI+MC+RR…_*
+**  Strong built-in support for embedding metadata + defining type / object extensions
+**  Can support model-based content now, better supporting integration into a single-source of truth specification database
+**  Can support ALL the document-based artifacts created / consumed by the SDPi+FHIR program … including test-related assertions, scripts, and reports
+**  Broad tooling support and platform integration + support community is equivalent to that of markdown
+**  Content editors today will have to use either markdown or AsciiDoc or similar – pathway for integration of other sources (e.g., Word) to AsciiDoc is easily achieved
+**  Support for Gherkin and other extensions already in place
+
+
+*Note:*  _A more complete evaluation of the journey to AsciiDoc is captured in the presentation https://github.com/IHE/sdpi-fhir/blob/master/RI%2BMC%2BRR%20Strategy/Gemini%20Publication%20Strategy%20-%202022%20-%202022-07-22A.pdf[Gemini Publication Strategy (2022.07.22A)]_
+
+With that, _What IS AsciiDoc?_  (title of this section) and _How do I get started?_ ...
 
 == Getting Started with AsciiDoc
 
-TODO:  Add basic references + link to some examples 
+As described on https://asciidoc.org/[AciiDoc.org]:
+
+[,,indent=5]
+____
+*_AsciiDoc is a plain text markup language for writing technical content. It’s packed with semantic elements and equipped with features to modularize and reuse content. AsciiDoc content can be composed using a text editor, managed in a version control system, and published to multiple output formats._*
+____
+
+It should also be noted that *AsciiDoc is NOT a markdown flavor* – it is a language purpose-built for technical specifications, with an extensive support community and tooling integration.  See the article https://asciidoc.org/["Compare AsciiDoc to other markup languages" on the AsciiDoc.org home page].
+
+To get started, there are some excellent resources, including:
+* https://asciidoc.org/[Links for tools and documentation on the AsciiDoc.org home page]
+* https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc Language Documentation]
+* https://asciidoc-py.github.io/index.html[AsciiDoc GitHub.io repository]
+
+And of course, application/tool specific documentation ...
 
 == Toolchain:  Authoring AsciiDoc-based Content 
 
-TODO:  Capture (subsections) github  support + IntelliJ / AsciiDoctor / PlantUML etc.
+#TODO:  Capture (subsections) github  support + IntelliJ / AsciiDoctor / PlantUML etc.#
+
+Support for creating and publishing AsciiDoc-based content is extensive, including native support in the GitHub editor (simply change from the default "md" to "AsciiDoc").
+
+The primary tool chain that is being used for the SDPi Supplement development is the following:
+
+.  *IntelliJ IDEA Platform*
+**  This integrated development environment provides a set of tools that allow for side-by-side panes for editing AsciiDoc content and real-time rendering view.
+**  https://www.jetbrains.com/idea/download/#section=windows[Download IntelliJ IDEA site] provides two options:
+
+***  Community Edition - Free, built on open source
+***  Ultimate - 30 day free trial; annual license is $150 (as of 2022.08.01!)
+***  For the purposes of SDPi content development, either should work, but compare the capabilities for your own needs
+.  *IntelliJ AsciiDoctor Plugin*
+**  This plugin adds AsciiDoc support integrated into the IntelliJ IDEA platform.
+**  https://intellij-asciidoc-plugin.ahus1.de/[Plugin information is available HERE]
+**  https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/index.html[and a User's Guide HERE]
+**  https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/installation.html#marketplace-via-settings[Installation via JetGrains Marketplace (free) via the IDE's settings]  From the IntelliJ IDEA File menu, select Settings->Plugins and search for AsciiDoc.  Select install.
+
+#TODO:  Sync with David G. on why https://nodejs.org/en/download/[node.js] needed to be downloaded & installed + integration of GitHub CLI + setting PATH and other system environment variables + integration with GitHub from IntelliJ#
+
+Other tools such as https://antora.org/[Antora] may be utilized in the future.
+
+Yes, there are some *AsciiDoc WYSIWYG tools available* ... good luck ... go for it!
+
+== Workflow:  From Creation to Review to Publication
+Once the IntelliJ IDEA / AsciiDoctor Plugin installation is completed, the sdpi-fhir repo can be branched, fetched to the local drive, and opened (File->Open) for editing.  The workflow for SDPi supplement updates can be summarized as follows:
+
+.  Branch the repo for the work to be done (using a browser interface, the desktop application, GitHub CLI, or other tooling)
+.  Push the branch and generate a Pull Request (back to the master)
+.  Review the changes on the regular SDPi Friday Zoom calls (or other meetings as necessary)
+.  Merge the approved changes
+.  <repeat ..>
+
+Once a complete version is ready for review beyond the project team, an HTML version will be generated for review and approval within the IHE Devices domain.  *Github Pages* may be used by the project team to automatically generate the publication-ready content.
+
+Once the DEV domain approves the specification for broader review, it will be published on http://ihe.github.io/publications[ihe.github.io/publications] for public comment and finally published on https://profiles.ihe.net/DEV/[profiles.ihe.net/DEV/].  This workflow is further detailed in https://github.com/IHE/publications/wiki/Authoring-long-form-Supplements-and-Whitepapers#overall-steps[Authoring - Overall steps] and https://github.com/IHE/publications/wiki/Authoring-long-form-Supplements-and-Whitepapers#detailed-publications-committee-process[Authoring - Detailed Publications committee process].
 
 == Toolchain:  Word-based Content Crafting
 
-TODO:  Capture use of Pandoc for conversion from Word to AsciiDoc and then "hand" integration into repo 
+#TODO: Capture use of Pandoc for conversion from Word to AsciiDoc and then "hand" integration into repo#
 
-== Toolchain:  Working with github repo branches 
+[#_toolchain_repo_wiki_branching_and_editing]
+== Toolchain:  Repo Wiki Branching and Editing
 
-TODO:  Add how to branch - push - pull request - review - merge
+{empty} +
+[,,indent=5]
+____
+*NOTE (2022.08.01):  _The github notes below are based on a workable approach for controlled github wiki editing; this will be corrected and updated by wiser people in the near future!_*
+____
 
-== TBD ... 
+{empty} +
+
+===  Github Wiki Challenges & Tooling Approach
+Though creating a branch in a https://github.com/IHE/sdpi-fhir/[github repo like sdpi-fhir] is simple enough (from the "<> Code" tab), similar support for wiki update projects is not so obvious, though just as desirable when having multiple contributors author articles on the same wiki.  To that end, after numerous documentation searches by a few individuals, the approach(es) below achieved the desired ends.
+
+Of course, on the github wiki pages, if you have sufficient authorization, there is a green "New page" button toward the top right; however, this simply provides for limited authoring based on the github AsciiDoc (or markdown) editor, and there is no repo branching support provided for this authoring interface.  Simple published page editing can also be accomplished using the built-in wiki page editor.  Simply select the grey "Edit" button next to the "New page" button.
+
+===  Example for a Github Wiki Branch Project
+
+The following platform configuration was used for updating the https://github.com/IHE/sdpi-fhir/wiki[sdpi-fhir github repo wiki]:
+
+*  Windows 10 on a Microsoft Surface 3 PC +
+*  Github Desktop (*GHD*) +
+*  PowerShell (*PSGit*) for GitHub CLI Command Line Interface +
+*  IntelliJ (*InJ*) platform (for editing AsciiDoc content, see <<Toolchain:  Authoring AsciiDoc-based Content>>)
+
+Github wiki pages also provide a URL for cloning the wiki.  See the "Clone this wiki locally" element on the right in the wiki page sidebar.
+
+Based on the platform tools above, the following steps can be used to clone, branch, edit and publsh sdpi-fhir repo wiki pages:
+
+. *Using PSGit, clone the wiki onto your local computer*
+*  copy the "clone this wiki locally" from the repo's wiki page (e.g., https://github.com/IHE/sdpi-fhir.wiki.git)
+*  create the home directory into which the wiki fils will be cloned (e.g., c:\sdpi-fhir\repositories\)
+*  PSGit:  cd :\sdpi-fhir\repositories\
+*  PSGit:  git clone https://github.com/IHE/sdpi-fhir.wiki.git
+*  PSGit:  ls
+*  At this point, you should see all the wiki files in a new sdpi-fhir.wiki directory
+. *Create a new branch from the local wiki master*
+*  GHD:  File "Add local repository ..." & follow the prompts providing the local file path to the wiki repo
+*  GHD:  Verify "Current repository" is set to sdpi-fhir.wiki
+*  GHD:  Under "Current branch" in the same status bar, select the down arrow, enter the name of the new branch & select "New branch" button
+*  PSGit:  git branch
+**  The new branch should show up and be selected
+**  "git branch -a" can be used to see what other branches may exist as well
+.  *Make Branch Visible*
+*  PSGit:  git push --set-upstream origin <branch name>
+**  Now the branch will be visible to other developers
+**  Note:  using the command line may need a https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token[GitHub personal access token (PAT)].  Follow the detailed directions.  Also, if the GHD application is being used and you are already logged in, a PAT will probably not be required.  GitHub CLI also caches these, so as long as the PAT "lease" is active, you should not have to use it again.
+.  *Edit wiki files*
+*  InJ:  Edit the files in the local repository directory to your heart's content!
+*  GHD:  As files are edited and saved to disk, the changes should also be reflected in the GHD windows
+.  *Commit Branch w/ Message ... as Normal*
+*  GHD:  Commit the branch using GHD as normal for all github repos
+.  *Publish Branch*
+*  GHD:  Normally at this point, GHD would provide a way to "Create Pull Request" but for this local wiki ... it is greyed out and not clear WHAT to do.  So ...
+*  PSGit:  git branch
+**  Confirm that the right branch is set
+*  PSGit:  git pull origin master
+*  PSGit:  git checkout master
+*  PSGit:  git merge <My Branch Name>
+*  PSGit:  git push -u origin master
+**  Verify from the browser that the changes are now publicly published on the repo's wiki
+.  *Delete Branch* (Optional)
+*  Note:  Normally this can be done from the github browser - but cannot switch to the sdpi-fhir.wiki project
+*  PSGit:  git branch -d <my branch name>
+{empty} +
+[,,indent=5]
+____
+Note:  Many people use different "git" tools or only the command line and never use the "desktop" tool. The general clone-branch-pull-merge-push-delete sequence above should be easily replicated with any git tooling.
+____
+
+
+== ...

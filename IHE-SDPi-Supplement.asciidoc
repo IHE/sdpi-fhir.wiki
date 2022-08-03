@@ -18,8 +18,10 @@ The following articles provide background rationale and guidance for the creatio
 * https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content] +
 * SDPi file organization scheme +
 * IHE Technical Framework organization in AsciiDoc +
+* Integrating resolved "Topics of Interest" into GitHub & SDPi Supplement +
 * Support for "Requirements Interoperability" +
 * Publishing content to HTML and PDF +
+* Workflow:  Creation to Review to Publication +
 * ... +
 
 
