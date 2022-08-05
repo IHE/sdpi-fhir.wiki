@@ -1,0 +1,22 @@
+= Managing SDPi Development Using GitHub Projects
+:toc: right
+
+#*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.#
+
+== GitHub Projects Overview
+#TODO:  Basic rationale for using github projects / issues / automation / kanban board / workflow / milestones / etc.  + "classic" vs. "new" projects, projects for AsciiDoc based guidance documents - Gemini SES+MDI projects NOT managed in github???#
+
+== Creating New Projects
+#TODO:  include links to relevant articles; projects that are already created vs. projects to be updated#
+
+== Workflow Using Issues & Automation
+#TODO:  Chart how to use automation and github "issues" to manage tasks and updates to the SDPi specifications and other work products (e.g., documents)#
+
+== Workflow Using Milestones
+#TODO:  Craft how to use github milestones for the tracking of multi-issue coordination around major capabilities / updates.  See https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests[Using Labels and Milestones to Track Work...]#
+
+
+
+
+
+

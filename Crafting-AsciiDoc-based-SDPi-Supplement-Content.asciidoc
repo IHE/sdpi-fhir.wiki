@@ -72,7 +72,7 @@ The primary tool chain that is being used for the SDPi Supplement development is
 **  https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/index.html[and a User's Guide HERE]
 **  https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/installation.html#marketplace-via-settings[Installation via JetGrains Marketplace (free) via the IDE's settings]  From the IntelliJ IDEA File menu, select Settings->Plugins and search for AsciiDoc.  Select install.
 
-#TODO:  Sync with David G. on why https://nodejs.org/en/download/[node.js] needed to be downloaded & installed + integration of GitHub CLI + setting PATH and other system environment variables + integration with GitHub from IntelliJ#
+#TODO:  Sync with David G. on why https://nodejs.org/en/download/[node.js] needed to be downloaded & installed + integration of GitHub CLI + setting PATH and other system environment variables + integration with GitHub from IntelliJ;  Consider also a Visual Studio Code environment setup here#
 
 Other tools such as https://antora.org/[Antora] may be utilized in the future.
 
@@ -95,6 +95,12 @@ Once the DEV domain approves the specification for broader review, it will be pu
 
 #TODO: Capture use of Pandoc for conversion from Word to AsciiDoc and then "hand" integration into repo#
 
+* https://pandoc.org/index.html[Pandoc - universal document converter - home page]
+* https://github.com/IHE/publications/wiki/Authoring-long-form-Supplements-and-Whitepapers#detailed-publications-committee-process[IHE Publications / Detailed Publications Committee Process] includes the following command line for converting from markdown (gmf) to HTML:
+
+``
+pandoc -r gfm --template=https://github.com/IHE/publications/wiki/ihe_template.html --metadata title="HIE-Whitepaper" --metadata path-prefix="../../" -w html -o index.html README.md
+``
 [#_toolchain_repo_wiki_branching_and_editing]
 == Toolchain:  Repo Wiki Branching and Editing
 
@@ -117,7 +123,7 @@ The following platform configuration was used for updating the https://github.co
 
 *  Windows 10 on a Microsoft Surface 3 PC +
 *  Github Desktop (*GHD*) +
-*  PowerShell (*PSGit*) for GitHub CLI Command Line Interface +
+*  PowerShell (*PSGit*) for GitHub CLI Command Line Interface (OR Terminal within InJ below) +
 *  IntelliJ (*InJ*) platform (for editing AsciiDoc content, see <<Toolchain:  Authoring AsciiDoc-based Content>>)
 
 Github wiki pages also provide a URL for cloning the wiki.  See the "Clone this wiki locally" element on the right in the wiki page sidebar.
