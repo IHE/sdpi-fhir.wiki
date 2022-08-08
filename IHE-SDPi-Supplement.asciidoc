@@ -16,7 +16,7 @@ The content of this created using https://asciidoc.org/[AsciiDoc] with a "best e
 The following articles provide background rationale and guidance for the creation, publication and maintenance of the SDPi supplement ...
 
 * https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content] +
-* https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects[Managing SDPi Development Using GitHub Projects] +
+* https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects.asciidoc[Managing SDPi Development Using GitHub Projects] +
 * SDPi file organization scheme +
 * IHE Technical Framework organization in AsciiDoc +
 * Integrating resolved "Topics of Interest" into GitHub & SDPi Supplement +
