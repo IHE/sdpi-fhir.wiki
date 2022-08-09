@@ -8,7 +8,7 @@ The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (
 
 The relationship of these profiles to other "foundational" standards is illustrated by the following diagram:
 
-image::./images/SDPi-FHIR-SDPi-Profiles-Model.png[,500,]
+image::./images/SDPi-FHIR-SDPi-Profiles-Model.png[,500,,,align="center"]
 
 {empty} +
 The content of this created using https://asciidoc.org/[AsciiDoc] with a "best effort" alignment to with the https://github.com/IHE/publications/wiki[IHE/publications] current process and technical / toolchain approach. 

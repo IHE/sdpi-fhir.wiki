@@ -1,7 +1,7 @@
 = Managing SDPi Development Using GitHub Projects
 :toc: right
 
-#*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.#
+#*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.  ALSO reference the general article on the home page about doing Gemini work & project planning#
 
 == GitHub Projects Overview
 #TODO:  Basic rationale for using github projects / issues / automation / kanban board / workflow / milestones / etc.  + "classic" vs. "new" projects, projects for AsciiDoc based guidance documents - Gemini SES+MDI projects NOT managed in github???#

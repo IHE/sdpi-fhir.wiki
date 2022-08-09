@@ -1,0 +1,95 @@
+= Program Coordination & Working Spaces
+Todd Cooper <todd@ornet.org>
+0.1, 2022.09.09: AsciiDoc article / repo wiki
+:toc: right
+:icons: font
+
+#TODO:  What do we want to do with the OTHER aspects of work not covered in the discussion below, namely Educational Materials, Demonstration Events, Workshops, etc.?#
+
+== Overview
+
+#TODO:  Characterize the Gemini SES+MDI program community and the kinds of work they do; purpose of this article is to provide a high-level overview for how that work is accomplished from initial ideas and topics to specific updates to files in the sdpi-fhir repository.#
+
+<*#PROVIDE A SIMPLE GRAPHIC# - community group + work stream(s) focus + "space" tooling *>
+
+The following sections look at how each group manages and tracks their respective focus areas, and how they coordinate work between each other.
+
+== General Community Co-Working
+
+*TODO:*  These are the three core community groups (SDPi, EP & CA), that will continue to meet, have discussions, record notes, take short term (informal) action items / tasks, and work
+
+The general Genii SES+MDI program community meets regularly and works to discuss their respective focus areas, working through various issues and topics, taking short term Action Items or Tasks, and accomplishing the overall work of the program.  Currently there are three core groups within the community:
+
+* *SDPi (Technical) Group* - primary focus is on the development of the technical specifications and related documentation +
+* *Ecosystem Pathway (Process/Quality) Group* - primary focus is on all the non-technical aspects that must be addressed to get a product to the market and in patient use (e.g., quality management, risk management, regulatory affairs, ...) +
+* *Conformity Assessment (CA) & Tooling* - primary focus is on the processes and tooling needed to ensure that solution developers and their products and services are fully conformant to the technical and process specifications from the other two groups
+
+*Working Space Focus:*  Confluence & Zoom
+
+Each group also has a set of *Topics of Interest (ToI)* that they maintain for discussions that take longer than a specific meeting and that when resolved will impact the program work and associated program plan.  See the related discussion below, <<TopicsOfInterestDiscussionResolution>>.
+
+For each of these groups, there are a set of core Confluence page links:
+
+* *SDPi Group*
+** Home:    See the general Gemini SES+MDI Program pages including
+***  https://confluence.hl7.org/x/Xzf9Aw[Device Interoperability using SDPi+FHIR (Program Home Page)]
+***  https://confluence.hl7.org/x/4ijxB[Hanging Gardens Framework (general standards & architectural approach)
+***  https://confluence.hl7.org/x/aojGBg[Library with EVERYTHING you ever wanted to know ...]
+** Meeting Notes:   https://confluence.hl7.org/x/5y7xB[Meeting Logs & Notes]
+** Action Items / Tasks:    https://confluence.hl7.org/x/XScLC[SDPi Action Items / Tasks (general)]
+** Topics of Interest:  https://confluence.hl7.org/x/0yPxB[SDPi Topics of Interest]
+* *EP Group*
+** Home:    https://confluence.hl7.org/x/XhPUB[Pathway to an Ecosystem of Plug-and-Trust Products]
+** Meeting Notes:   https://confluence.hl7.org/x/H5ZiBQ[Gemini 2022 EP Discussion Notes]
+** Action Items / Tasks:    https://confluence.hl7.org/x/jScLC[EP Action Items / Tasks]
+** Topics of Interest:  https://confluence.hl7.org/x/KJZiBQ[EP Topics of Interest Table]
+* *CA Group*
+** Home:    https://confluence.hl7.org/x/KA7xB[Conformity Assessment & Tooling]
+** Meeting Notes:   https://confluence.hl7.org/x/iK5iBQ[CA & Tooling Discussion Notes]
+** Action Items / Tasks:    https://confluence.hl7.org/x/gScLC[CA & Tooling Action Items / Tasks]
+** Topics of Interest:  ToI table not yet defined; see https://confluence.hl7.org/x/wRsLC[PAT - Findings from Testing Events]
+
+To participate in any of the regularly scheduled Zoom meetings, please contact mailto:Todd@ORNET.org[Todd Cooper] or mailto:johnrhoads@johnrhoads.net[John Rhoads].
+
+
+=== Informal Action Item / Task Tracking
+
+During each group's discussions, they may come up with short term action items or tasks that need further effort but outside of the core deliverables and activities of the program plan.  Each group captures these in the discussion notes and regularly reviews them on their Action Items pages.  Action Items may include finding some references for the group or creating a graphic or consulting with some other experts, etc.
+
+Ultimately these short term / informal items are either completed, or they may result in additional issues or deliverables that need to be integrated into the program plan (see <<ProgramPlanningTracking>>) or specific deliverables (see <<WorkProductDevelopmentProjedtTracking>>).
+
+=== Topics of Interest Discussion & Resolution [[TopicsOfInterestDiscussionResolution]]
+
+When topics or issues are indentified during a group's discussions and it is determined that more investigation will be required to both understand the issue as well as come to a consensus approach, a "Topic of Interest" is created for the group, serving as a home for the focused discussions and ultimately for its resolution.  The following graphic illustrates this process:
+
+image::./images/Gemini_EP_Topic_Workflow_2022-02-07A.png[ToI,500,,,align="center"]
+
+If the consensus resolution results in "Formalized in SES+MDI Artifacts", this will include addition of one or more tasks and milestones to the program plan (see <<ProgramPlanningTracking>>) and deliverables and project issues and milestones to the program repository (see <<WorkProductDevelopmentProjedtTracking>>).
+
+=== Document & Paper Development
+
+Although the primary technical focus of the Gemini SES+MDI program is the creation and maintenance of the SDPi specification ( as a supplement to the IHE Devices (DEV) Technical Framework), additional deliverables may be crafted such as an EP Guidance document or a paper on how product conformity assessment and "regulatory submission ready" test reports will be achieved.  This may also be part of a ToI resolution, for example, a guidelines document for how networks of SDPi plug-and-trust products should be configured to properly support alarm delegation, "cDAS" systems and smart alerting components.  Though all the technical provisions may be included in the SDPi specification, a document such as this would provide additional help for implementers that may not be clear when reviewing the specifications.
+
+In these cases, a work stream will be added to the program, along with milestones and tasks, and then a home in the sdpi-fhir repository will be created for the document, and it will be developed in the same way as the core SDPi specification.
+
+*ALTERNATIVE*:  Alternatively, a different repo can be created for the document and a whole different github infrastructure / configuration created and utilized.
+
+== Program Planning & Tracking  [[ProgramPlanningTracking]]
+
+*TODO:*  Program planning (deliverables / milestones / dates / work streams / etc.) will be managed using a simple tool that can be accessed and used by all involved in this task.  SmartSheet will be used initially ... maybe permanently.
+
+== Work Product Development & Project Tracking  [[WorkProductDevelopmentProjedtTracking]]
+
+*TODO:*  When actual development work is ready to begin, it will be managed and tracked using github Projects / Milestones / Issues / Branch-Pull-Merge / Kanban Board ... use of labels for grouping; possibility of milestones / projects covering multiple repos (out of scope but mention it)
+
+For more detail, see:
+
+[.indent]
+https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects.asciidoc[Managing SDPi Development Using GitHub Projects]
+
+== Coordinating Project Plans and Development Activities
+
+TODO:  Reiterate the intersection between a "high level" project plan and the github Project / Milestones / Issues / Labels constructs; consider adding either a table or graphic to show the process and artifacts;  nail the detail in a process if possible.
+
+
+
