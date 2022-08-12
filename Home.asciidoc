@@ -15,8 +15,8 @@ For general and extensive program information (including presentations, meeting 
 
 *Articles & Collections*
 
-* Program-Coordination-Working-Spaces.asciidoc[Gemini SES+MDI Program Coordination & Working Spaces]
-* https://github.com/IHE/sdpi-fhir/wiki/Organization of the sdpi-fhir repository
+* https://github.com/IHE/sdpi-fhir/wiki/Program-Coordination-Co-Working-Spaces.asciidoc[Gemini SES+MDI Program Coordination & Co-Working Spaces]
+* Organization of the sdpi-fhir repository
 * https://github.com/IHE/sdpi-fhir/wiki/IHE-SDPi-Supplement[IHE SDPi Supplement Collection]
-* https://github.com/IHE/sdpi-fhir/wiki/Conformity-Assessment-and-Tooling[Conformity Assessment (CA) & Tooling]
+* https://github.com/IHE/sdpi-fhir/wiki/Conformity-Assessment-and-Tooling[Conformity Assessment (CA) & Tooling Collection]
 * ...

@@ -1,5 +1,9 @@
 = Conformity Assessment & Tooling for Gemini SES+MDI
 
+
+[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+
+
 The SES+MDI program has a key focus on realizing an ecosystem of plug-and-trust interoperable medical technology PRODUCTS.  To achieve this, a robust testing and product conformity assessment (CA) must be established and maintained.  Given the complexity of these technologies and the high risk - even regulatory oversight - of many of these products, additional rigor must be supported by the CA program, and a new level of implementer support (i.e., product developers) must be established.
 
 For example, SES+MDI product developers already have to use requirements management tooling that is linked to product capabilities and standards-based requirements that are then extensively tested ... all part of the V-Model for product development and existing conformity assessment programs.  Thus the Gemini RI+MC+RR provides the requirements formalization + traceability & coverage from CA that is needed to better support adoption of open standards-based interoperability technology - Gemini SES+MDI!

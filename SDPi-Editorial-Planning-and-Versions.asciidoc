@@ -1,0 +1,62 @@
+= SDPi Editorial Planning & Versions
+Todd Cooper <todd@ornet.org>
+0.1, 2022.08.12: AsciiDoc article / repo wiki
+:toc: right
+:icons: font
+
+[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+
+== SDPi Editorial Team
+TODO:  Add roles + assignments (incl Javier as Editor); note linkages to project planning SmartSheet + github Issues assignments
+
+##Consider converting the below into a table:  Role + Description + Assignment (w/mailto: included) ##
+
+*Roles*:
+Editor (actually craft AsciiDoc content that goes into the specification and related files)
+Content Contributor (contributes content, maybe in AsciiDoc, or Word or whatever)
+SME (e.g., topic of interest contribution, reviewer of detailed content, specific subtasks)
+Reviewer (general review of content as it is added to the specification and related pages)
+
+
+*Role Assignments* (draft)
+
+*Editors* - Todd, David, Peter, Ken, Javier, …
+
+**Content Contributors **- Editors + Tobias, Bjoern... others from the various groups
+
+**SMEs **- Above + those who are participating in the above + all in the various groups
+
+**Reviewers **- this is broadened to those in the IHE DEV & HL7 DEV groups + invited groups such as the broader OR.NET community
+
+
+*Responsibilities* (*_draft_*)
+
+SDPi 1.0 Specification (Todd)
+SDPi TF-0: Todd
+SDPi TF-1: Todd
+    SDPi TF-1 Appendix C Use Cases: Ken, Peter
+SDPi TF-2: David
+    SDPi TF-2 subsections - additional contributors may be assigned
+SDPi TF-3: Todd
+
+
+== SDPi Development Cycles
+TODO:  Quarterly Updates; 1 - 2 major / year; 2-3 minor .. or as needed; factor in CAT and public demo event support
+
+== SDPi Specification Versions
+
+=== What's in a Version?
+TODO:  Use Case Feature / capabilities; technical capabilities; ToI; Fixes;  who decides?!
+
+
+=== Major & Minor Versioning
+TODO:  What constitutes a major vs. minor version?  Proposal use case / technical capabilities that are identified as business critical on an annual review + minor as incremental updates;
+
+=== SDPi 1.0
+TODO:  Indicate the Use Case Features / ToI Features to be included <by link to ToI table>
+
+=== SDPi 1.x
+TODO:  Placeholder for those items that
+
+=== SDPi 2.0
+TODO:  Add those capabilities that have already been recognized as 2023 features, including Alarm Delegation / SAS; PKP integration;

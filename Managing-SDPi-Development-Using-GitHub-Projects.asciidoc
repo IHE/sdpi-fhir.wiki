@@ -1,6 +1,10 @@
 = Managing SDPi Development Using GitHub Projects
 :toc: right
 
+
+[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+
+
 #*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.  ALSO reference the general article on the home page about doing Gemini work & project planning#
 
 == GitHub Projects Overview

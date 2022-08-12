@@ -1,10 +1,12 @@
-= Program Coordination & Working Spaces
+= Program Coordination & Co-Working Spaces
 Todd Cooper <todd@ornet.org>
 0.1, 2022.09.09: AsciiDoc article / repo wiki
 :toc: right
 :icons: font
 
-#TODO:  What do we want to do with the OTHER aspects of work not covered in the discussion below, namely Educational Materials, Demonstration Events, Workshops, etc.?#
+
+[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+
 
 == Overview
 
@@ -24,7 +26,7 @@ The general Genii SES+MDI program community meets regularly and works to discuss
 * *Ecosystem Pathway (Process/Quality) Group* - primary focus is on all the non-technical aspects that must be addressed to get a product to the market and in patient use (e.g., quality management, risk management, regulatory affairs, ...) +
 * *Conformity Assessment (CA) & Tooling* - primary focus is on the processes and tooling needed to ensure that solution developers and their products and services are fully conformant to the technical and process specifications from the other two groups
 
-*Working Space Focus:*  Confluence & Zoom
+*Co-Working Space Focus:*  Confluence & Zoom
 
 Each group also has a set of *Topics of Interest (ToI)* that they maintain for discussions that take longer than a specific meeting and that when resolved will impact the program work and associated program plan.  See the related discussion below, <<TopicsOfInterestDiscussionResolution>>.
 
@@ -72,7 +74,14 @@ Although the primary technical focus of the Gemini SES+MDI program is the creati
 
 In these cases, a work stream will be added to the program, along with milestones and tasks, and then a home in the sdpi-fhir repository will be created for the document, and it will be developed in the same way as the core SDPi specification.
 
-*ALTERNATIVE*:  Alternatively, a different repo can be created for the document and a whole different github infrastructure / configuration created and utilized.
+[NOTE]
+====
+Another alternative is to create a different github repository for each document or paper (or other deliverables) to be created.  Perhaps if the work was starting fresh, this would be a preferred approach; however, at the 2.5 year stage, we have the sdpi-fhir repository that is used to persist all the project materials to date.  This includes presentations (PDF and pptx), models and other xml files, document drafts and supporting content, etc.  As a result, it is easier to continue this one-repo approach and to manage it (e.g., by the folder structure and projects / issues / labels etc) as we are for all the other work items.
+====
+
+=== Other Co-Working Aspects
+
+Though the core work of the Genini SES+MDI program is covered above there are additional activities, workstreams and deliverables that should be factored in at some point. For example, the creation of *_educational materials_* to help those who are reviewing, adopting or implementing the specifications.  Integration of these may be added at a later date when needed, but it is expected that they will leverage the same co-working spaces as above, though, specialized groups (other than SDPi / EP / CA) may be created for those purposes.
 
 == Program Planning & Tracking  [[ProgramPlanningTracking]]
 
@@ -90,6 +99,4 @@ https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Pro
 == Coordinating Project Plans and Development Activities
 
 TODO:  Reiterate the intersection between a "high level" project plan and the github Project / Milestones / Issues / Labels constructs; consider adding either a table or graphic to show the process and artifacts;  nail the detail in a process if possible.
-
-
 

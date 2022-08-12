@@ -1,6 +1,10 @@
 = Crafting AsciiDoc-based SDPi Supplement Content
 :toc: right
 
+
+[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+
+
 == Word, markdown, ... AsciiDoc?
 Or ... _Why AsciiDoc?_  And ... _What IS AsciiDoc anyway?!_
 
