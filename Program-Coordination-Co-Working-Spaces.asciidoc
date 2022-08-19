@@ -64,7 +64,7 @@ Ultimately these short term / informal items are either completed, or they may r
 
 When topics or issues are indentified during a group's discussions and it is determined that more investigation will be required to both understand the issue as well as come to a consensus approach, a "Topic of Interest" is created for the group, serving as a home for the focused discussions and ultimately for its resolution.  The following graphic illustrates this process:
 
-image::./images/Gemini_EP_Topic_Workflow_2022-02-07A.png[ToI,500,,,align="center"]
+image::./images/Topic-of-Interest-Workflow.png[ToI,500,,,align="center"]
 
 If the consensus resolution results in "Formalized in SES+MDI Artifacts", this will include addition of one or more tasks and milestones to the program plan (see <<ProgramPlanningTracking>>) and deliverables and project issues and milestones to the program repository (see <<WorkProductDevelopmentProjedtTracking>>).
 

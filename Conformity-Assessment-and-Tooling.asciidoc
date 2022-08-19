@@ -10,7 +10,7 @@ For example, SES+MDI product developers already have to use requirements managem
 
 In understanding the overall information flows and ecosystem workflow "orchestration" associated with this program, the following "quick & dirty" graphic was created:
 
-image::./images/SDPI-FHIR-CA-Ecosystem-Model.png[,500,]
+image::./images/SDPI-FHIR-CA-Ecosystem-Model.png[,500,,,align="center"]
 
 {empty} +
 The following articles provide background rationale and guidance for a robust conformity assessment and tooling strategy in support of the Gemini SES+MDI product ecosystem ...

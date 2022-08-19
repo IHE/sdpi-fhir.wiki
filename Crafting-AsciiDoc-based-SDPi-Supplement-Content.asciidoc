@@ -176,4 +176,10 @@ Note:  Many people use different "git" tools or only the command line and never 
 ____
 
 
+== AsciiDoc Editorial Guidelines
+
+#TODO:  This section will capture specific guidelines for how to format common IHE TF content + RI in AsciiDoc
+
+[RED]#**QUESTION:  SHOULD THIS BE A SEPARATE ARTICLE?  OR CONTENT IN THE PROPOSED ARTICLES:  HE Technical Framework organization in AsciiDoc / Support for "Requirements Interoperability" ???**#
+
 == ...
