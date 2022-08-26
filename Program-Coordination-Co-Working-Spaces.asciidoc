@@ -5,32 +5,45 @@ Todd Cooper <todd@ornet.org>
 :icons: font
 
 
-[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+== Overview: _From Discussion to Planning to Development_
+
+The joint IHE-HL7 Gemini SES+MDI program brings together a broad community of experts, not only from the devices (DEV) working groups of both organizations, but subject matter experts from other organizations (e.g., ISO/IEEE 11073) and industry at large (e.g., https://ornet.org/en/[_OR.NET consortium in Germany_]).  These stakeholders each bring their own unique and important perspective on the program's objectives -- *_Creation of an Ecosystem of Plug-and-Trust interoperable medical device products that are Safe, Effect & Secure_* -- meeting regularly, presenting & discussing the work at hand, planning and tracking the overall program activities, and focusing on the development of program "artifacts", especially the SDPi profiles specification.
+
+This article describes the various communities at work within the Gemini project, with a particular focus on how they coordinate their efforts -- both indiviually within a focus community as well as across the communities -- and the tool chains that support this "co-working", from initial ideas and "topics of interest" to specific detailed changes in the artifacts they create.   The following _<<figure_sdpi-fhir-tooling-overview>>_ provides an overview of the process and tooling that is used to support this co-working within the Gemnini SES+MDI program:
+
+[[figure_sdpi-fhir-tooling-overview]]
+//
+// NOTE:  When adding the "title=..." in the commented out line, the graphic ends up being side to side ... but at least it has a title!
+// Alternative approach for a centered, smaller graphic but with a Figure 1 that is under the image (vs. all the way to the left
+//     image::./images/SDPi-FHIR-Project-Tooling-Overview.png[ToI,500,,,align="center"]
+// but then the reference has backets around it "[ ... ]" vs just the figure title ???
+//
+image::./images/SDPi-FHIR-Project-Tooling-Overview.png[title="Gemini SES+MDI Program Community Co-Working Tooling Support",ToI,500,,,align="center"]
 
 
-== Overview
+Though this illustration may appear over complicated, the three levels of focus actually result in efficient co-working for the different teams as they move from discussion and ideas to plans to development and implementation.
 
-#TODO:  Characterize the Gemini SES+MDI program community and the kinds of work they do; purpose of this article is to provide a high-level overview for how that work is accomplished from initial ideas and topics to specific updates to files in the sdpi-fhir repository.#
+The following sections look at how each group manages and tracks their respective focus areas, and how they coordinate work across the three levels:  Community Discussion to Planning / Tracking to Artifact Development.
 
-<*#PROVIDE A SIMPLE GRAPHIC# - community group + work stream(s) focus + "space" tooling *>
+Related information is provided in these additional articles:
 
-The following sections look at how each group manages and tracks their respective focus areas, and how they coordinate work between each other.
+* https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects[Managing SDPi Development Using GitHub Projects]
 
-== General Community Co-Working
+* https://github.com/IHE/sdpi-fhir/wiki/SDPi-Editorial-Planning-and-Versions[SDPi Editorial Plan & Versions]
 
-*TODO:*  These are the three core community groups (SDPi, EP & CA), that will continue to meet, have discussions, record notes, take short term (informal) action items / tasks, and work
+== General Gemini Community Co-Working
 
 The general Genii SES+MDI program community meets regularly and works to discuss their respective focus areas, working through various issues and topics, taking short term Action Items or Tasks, and accomplishing the overall work of the program.  Currently there are three core groups within the community:
 
 * *SDPi (Technical) Group* - primary focus is on the development of the technical specifications and related documentation +
 * *Ecosystem Pathway (Process/Quality) Group* - primary focus is on all the non-technical aspects that must be addressed to get a product to the market and in patient use (e.g., quality management, risk management, regulatory affairs, ...) +
-* *Conformity Assessment (CA) & Tooling* - primary focus is on the processes and tooling needed to ensure that solution developers and their products and services are fully conformant to the technical and process specifications from the other two groups
+* *Conformity Assessment (CA) & Tooling Gruop* - primary focus is on the processes and tooling needed to ensure that solution developers and their products and services are fully conformant to the technical and process specifications from the other two groups
 
-*Co-Working Space Focus:*  Confluence & Zoom
+Co-Working Space Tooling Focus:  https://confluence.hl7.org/x/Xzf9Aw[*_Confluence_*]
 
 Each group also has a set of *Topics of Interest (ToI)* that they maintain for discussions that take longer than a specific meeting and that when resolved will impact the program work and associated program plan.  See the related discussion below, <<TopicsOfInterestDiscussionResolution>>.
 
-For each of these groups, there are a set of core Confluence page links:
+For each of these groups, there are a set of core Confluence page links that capture discussion _Notes & Presentations_, _Action Items / Tasks_, and _Topics of Interest_:
 
 * *SDPi Group*
 ** Home:    See the general Gemini SES+MDI Program pages including
@@ -75,9 +88,8 @@ Although the primary technical focus of the Gemini SES+MDI program is the creati
 In these cases, a work stream will be added to the program, along with milestones and tasks, and then a home in the sdpi-fhir repository will be created for the document, and it will be developed in the same way as the core SDPi specification.
 
 [NOTE]
-====
 Another alternative is to create a different github repository for each document or paper (or other deliverables) to be created.  Perhaps if the work was starting fresh, this would be a preferred approach; however, at the 2.5 year stage, we have the sdpi-fhir repository that is used to persist all the project materials to date.  This includes presentations (PDF and pptx), models and other xml files, document drafts and supporting content, etc.  As a result, it is easier to continue this one-repo approach and to manage it (e.g., by the folder structure and projects / issues / labels etc) as we are for all the other work items.
-====
+
 
 === Other Co-Working Aspects
 
@@ -85,18 +97,52 @@ Though the core work of the Genini SES+MDI program is covered above there are ad
 
 == Program Planning & Tracking  [[ProgramPlanningTracking]]
 
-*TODO:*  Program planning (deliverables / milestones / dates / work streams / etc.) will be managed using a simple tool that can be accessed and used by all involved in this task.  SmartSheet will be used initially ... maybe permanently.
+As the Gemini communities -- SDPi, Ecosystem Pathway, and Conformity Assessment & Tooling -- identify program deliverables and tasks, these are formalized in a project planning and tracking tool:  https://www.smartsheet.com/[SmartSheet].
 
-== Work Product Development & Project Tracking  [[WorkProductDevelopmentProjedtTracking]]
+NOTE:  Why _SmartSheet_?  As is the case with most of the technologies and tools used by the IHE-HL7 Gemini project, it is a combination of availability, ease of use, and familiarity by those actually doing the work and using the tool.  In this case, the tool is easy to use, to share via the cloud, to allow multiple users to simultaneously update, etc. +
+{empty} +
+Will this tool be used ... forever?!  Maybe ... but probably not.  for now, though, it fits a key need for the project team and will enable productive coordinated co-working through 2023.
+
+Co-Working Space Tooling Focus:  https://www.smartsheet.com/[*_SmartSheet_*]
+
+The https://app.smartsheet.com/sheets/cVgHmFrV4G9PjMxGm67F65Jmw2g7qv9xRxRqqqM1[*_Gemini SES+MDI Program plan_*] currently (2022.08) includes detailed Tasks and Finish Dates for the following projects:
+
+* *IHE Specification Transition to RI+MC+RR Support* -- Focuses on the use of AsciiDoc, Github, HTML publication, etc. to support the program objectives:  RI+MC+RR (Requirements Interoperability + Model Centric + Regulatory submission Ready)
+* *IHE SDPi Specification (1.0)* -- This is the detailed tasking around the creation of the first version of the SDPi profiles specification, up through submission for Trial Implementation (TI) publication.
+
+Specific detail as to capabilities supported by SDPi 1.0 and subsequent versions is provided in the article:  https://github.com/IHE/sdpi-fhir/wiki/SDPi-Editorial-Planning-and-Versions[_SDPi Editorial Plan & Versions_].
+
+Note that there are other project areas contained within the plan sheet.  These will be detailed out as the communities continue to discuss and refine the planning.  Additionally, specific project deliverables such as an "Ecosystem Pathway Guidelines" document, or a "Conformity Assessment Strategy" document have yet to be added to the plan.  _Stay tuned!_
+
+As illustrated in _<<figure_sdpi-fhir-tooling-overview>>_ above, the detail in the planning sheet is at the Project, Tasks + Finish Date high-level.  The intent is to only include the level of detail necessary to ensure coordination and the ability to track progress.  Most of the co-working detail will be managed in Github at the development aspect of the program work.
+
+== Artifact Development & Project Tracking  [[WorkProductDevelopmentProjedtTracking]]
 
 *TODO:*  When actual development work is ready to begin, it will be managed and tracked using github Projects / Milestones / Issues / Branch-Pull-Merge / Kanban Board ... use of labels for grouping; possibility of milestones / projects covering multiple repos (out of scope but mention it)
 
-For more detail, see:
+Once the project planning is complete (at least at an initial level), then the core focus of activity is within the program's https://github.com/IHE/sdpi-fhir/wiki[IHE github repository:  _sdpi-fhir_].
 
-[.indent]
-https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects.asciidoc[Managing SDPi Development Using GitHub Projects]
+Co-Working Space Tooling Focus:  https://github.com/IHE/sdpi-fhir/wiki[*_Github_*]
 
-== Coordinating Project Plans and Development Activities
+The following article provides detail for how github is used to facilitate and manage each project's development activities:  https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects.asciidoc[_Managing SDPi Development Using GitHub Projects_]
 
-TODO:  Reiterate the intersection between a "high level" project plan and the github Project / Milestones / Issues / Labels constructs; consider adding either a table or graphic to show the process and artifacts;  nail the detail in a process if possible.
+As shown in the graphic above, SmartSheet constructs are lined to Github constructs, namely:
+
+* Project => Project
+* Task => Issue
+* Finish Date => Milestone
+
+Given the limited level of detail at the project/task planning level, additional subtasks may be added in the Github Issue (as Task boxes).  This helps ensure that a limited amount of information is duplicated between the two tools and that the project management content only has the level of detail necessary to plan and track  program activities.
+
+The integrated project "kanban" board allows for easy viewing of development activity status.  All artifact updates are persisted in the repository (sdpi-fhir), and all review discussions, decisions / resolutions, and approvals are also captured.
+
+NOTE:  Automation between SmartSheet and Github is possible (there are a number of open source tools available), but at the present, the updates (e.g., task status and completion or milestone changes), will be accomplished manually.
+
+== Closing-the-Loop from Discussions to Plans to Development
+
+As shown on _<<figure_sdpi-fhir-tooling-overview>>_, connections from the community discussions are formalized in and linked to project planning & tracking sheets, which are in turn linked to the detailed work of developing and managing project deliverables.
+
+Simple URL links between each of these layers helps ensure connection.  For example, though the detailed review of tasks is captured in github, general notes from the meeting are recorded in Confluence.  To ensure the "loop is closed" between the tooling and layers, URL links can be placed in both the discussion notes and the github issue being reviewed.  This is particularly useful when there are weekly group reviews (e.g., in the SDPi Friday meetings) and there is a need to capture both who was present in the meeting as well as additional discussion that is related but not included in the Github review details.
+
+One fact -- one place -- _Ain't it wundurful?!_
 

@@ -2,13 +2,17 @@
 :toc: right
 
 
-[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
-
-
 #*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.  ALSO reference the general article on the home page about doing Gemini work & project planning#
 
-== GitHub Projects Overview
+== GitHub Projects - Overview & Co-working Space
 #TODO:  Basic rationale for using github projects / issues / automation / kanban board / workflow / milestones / etc.  + "classic" vs. "new" projects, projects for AsciiDoc based guidance documents - Gemini SES+MDI projects NOT managed in github???#
+
+See the related article "Program Coordination Co-Working Spaces" <add a link to the article here>
+Include graphic with flow from confluence to smartsheet (or Excel) to github stuff below
+
+
+image::./images/SDPi-FHIR-Project-Tooling-Overview.png[ToI,500,,,align="center"]
+
 
 == Creating New Projects
 #TODO:  include links to relevant articles; projects that are already created vs. projects to be updated#
@@ -21,6 +25,11 @@
 
 === Issue Creation
 For each Issue
+
+Note:  Issues are plan tasks that have no sub tasks
+higher order tasks become milestones
+
+QUESTION:  Issues outside of milestones?  Issues that are also a milestone?
 
 === Issue Automation / Project Kanban Board
 Project & issue "automation" is accomplished as follows:
@@ -62,8 +71,10 @@ When work is ready to begin ...
 == Workflow Using Milestones
 #TODO:  Craft how to use github milestones for the tracking of multi-issue coordination around major capabilities / updates.  See https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests[Using Labels and Milestones to Track Work...]#
 
+Note:  SmartSheet "Finish" milestones are at the task level where there are no further subtasks; some discretion should be applied!
 
-
+##<note %completion is in github not SmartSheet!>
+##
 
 
 

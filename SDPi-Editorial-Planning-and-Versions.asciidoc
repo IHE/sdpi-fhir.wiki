@@ -4,59 +4,200 @@ Todd Cooper <todd@ornet.org>
 :toc: right
 :icons: font
 
-[RED]#**NOTE:  _THIS PAGE IS STILL UNDER DEVELOPMENT!_**#
+== SDPi Development Cycles & Versioning
 
-== SDPi Editorial Team
-TODO:  Add roles + assignments (incl Javier as Editor); note linkages to project planning SmartSheet + github Issues assignments
-
-##Consider converting the below into a table:  Role + Description + Assignment (w/mailto: included) ##
-
-*Roles*:
-Editor (actually craft AsciiDoc content that goes into the specification and related files)
-Content Contributor (contributes content, maybe in AsciiDoc, or Word or whatever)
-SME (e.g., topic of interest contribution, reviewer of detailed content, specific subtasks)
-Reviewer (general review of content as it is added to the specification and related pages)
-
-
-*Role Assignments* (draft)
-
-*Editors* - Todd, David, Peter, Ken, Javier, …
-
-**Content Contributors **- Editors + Tobias, Bjoern... others from the various groups
-
-**SMEs **- Above + those who are participating in the above + all in the various groups
-
-**Reviewers **- this is broadened to those in the IHE DEV & HL7 DEV groups + invited groups such as the broader OR.NET community
-
-
-*Responsibilities* (*_draft_*)
-
-SDPi 1.0 Specification (Todd)
-SDPi TF-0: Todd
-SDPi TF-1: Todd
-    SDPi TF-1 Appendix C Use Cases: Ken, Peter
-SDPi TF-2: David
-    SDPi TF-2 subsections - additional contributors may be assigned
-SDPi TF-3: Todd
-
-
-== SDPi Development Cycles
-TODO:  Quarterly Updates; 1 - 2 major / year; 2-3 minor .. or as needed; factor in CAT and public demo event support
-
-== SDPi Specification Versions
+This article addresses specific details about SDPi specification versions, both planned and historic.  To get a more general perspective on the development process and co-working within the collaboration community, see the related article:  https://github.com/IHE/sdpi-fhir/wiki/Program-Coordination-Co-Working-Spaces[Gemini Program Coordination & Co-Working Spaces].
 
 === What's in a Version?
-TODO:  Use Case Feature / capabilities; technical capabilities; ToI; Fixes;  who decides?!
 
+As seen in the release detail sections below (e.g., <<sdpi_v_1.0_detail>>), each release integrates content from different sources:
+
+* Use Case Features / Capabilities (e.g., Smart Alarming)
+* Technical Capabilities (e.g., alert delegation)
+* https://confluence.hl7.org/x/0yPxB[Topics of Interest] that have been resolved and are ready for implementation
+* Ecosystem Pathway Requirements (e.g., SES application)
+* RI+MC+RR (metadata) support
+* Corrections, Fixes ...
 
 === Major & Minor Versioning
-TODO:  What constitutes a major vs. minor version?  Proposal use case / technical capabilities that are identified as business critical on an annual review + minor as incremental updates;
+Release versions have a major and a minor version number, which is allocated as follows:
 
-=== SDPi 1.0
-TODO:  Indicate the Use Case Features / ToI Features to be included <by link to ToI table>
+*Major* - Use Case {plus} Technical Capabilities that represent significant additions to the SDPi ecosystem
 
-=== SDPi 1.x
-TODO:  Placeholder for those items that
+*Minor* - Corrections / fixes, Topics of Interest integration, _incremental_ scenario / technical capability support
 
-=== SDPi 2.0
-TODO:  Add those capabilities that have already been recognized as 2023 features, including Alarm Delegation / SAS; PKP integration;
+As stated in the following section, major versions will generally be released annually.  Of course, Major versions also integrate those enhancements that might otherwise be in the next Minor update release.
+
+=== Development Cycles
+Once SDPi 1.0 is published (see target "Date" in the _<<table_version_planning_history>>_ table below), development of subsequent versions is intended for a *_quarterly release cycle_*, as follows:
+
+. (2 Months)  Planning for the next release
+. (3 Months)  Development of content for next release
+. (1 Month)   IHE-HL7 Internal WG Review
+. (1 Month)   Public Comment & Resolution
+
+Completion of step (2) above would be the end of each calendar quarter.
+
+CAUTION:  Alternatively, releases may be advanced in a 3-per-year cadence and aligned with the HL7 balloting cycle as well.
+
+Although step (1) indicated that next release planning will happen on a quarterly basis, major version planning (e.g., 2.0, 3.0, 4.0, etc.) will generally occur on an annual basis, updating a multi-year roadmap.  For more information, contact mailto:todd@ornet.org[Todd Cooper / Program Manager].
+
+== SDPi Version Plan / History
+The following _<<table_version_planning_history>>_ table provides SDPi specification version planning and history information:
+
+[[table_version_planning_history]]
+.A  SDPi Version Planning & History
+
+[%autowidth]
+[cols="^1,^1,^1,<1,<1"]
+|===
+| Version | Date | Projects | Scope | Comment
+
+.^| 1.0
+.^| 2023.01.02
+.^| https://github.com/IHE/sdpi-fhir/projects/3[SDPi 1.0 Baseline Document (Ready for Review)]
+a| *Use Case Capabilities:* +
+
+* Remote viewing of patient data & alert events +
+
+* Bedside / Central Station / Outside ICU or Isolation room
+
+* *_Basic_* SDPi-P, SDPi-R & SDPi-A
+
+* *_Basic_* V2 Gateways for DEC & ACM
+
+See <<sdpi_v_1.0_detail>> for more information.
+
+| Date will be when the SDPi 1.0 TF will be submitted for publication
+
+
+.^| 1.1
+.^| 2023.06.01
+.^| TBD
+| TBD
+
+See <<sdpi_v_1.1_detail>> for more information.
+
+| Core content will be completed end Q1 2023
+
+.^| 2.0
+.^| 2023.09.01
+.^| TBD
+| TBD
+
+See <<sdpi_v_2.0_detail>> for more information.
+
+| Core content will be completed end Q2 2023
+
+|===
+
+=== SDPi Version: 1.0 (Detail)  [[sdpi_v_1.0_detail]]
+
+**Use Cases:**
+
+* Remote View of patient data and alert events
+** At the bed side
+*** Device data are displayed on other devices assigned to the same patient e.g. ventilation parameters, waves and alerts are displayed along with other vital signs parameter and alerts at the patient monitor.
+** Outside the ICU/isolation room
+*** Device data are displayed at a hallway display in order to provide consolidated overview of the patient’s condition outside of the patient room.
+** At the central station
+*** Device data are displayed at a central station providing a consolidated overview of the health condition of multiple patients.
+* PoC Device Data export to hospital information systems (e.g. EMR, alarm integrator, etc.)
+** Data export according IHE DEC und ACM Profiles
+** DIS (w/o Quiet / Silent ICU) with IHE ACM Profile
+** For SDPi 1.0, only outgoing gateway actors will be supported (SOMDS to Enterprise) and not incoming (e.g., patient demographics query)
+
+{empty} +
+
+**Technical Scope: **
+
+* *SDPi-P*  (Plug-and-trust Interoperability)
+** SDC Discovery
+** Time Synchronisation
+*** Options of synchronizing the real-time clock of the device with the local wall clock time using a NTP time server
+** Connection and Data Exchange Handling and Timing Requirements
+*** Connection Time delay (ToI topic)
+*** Initial MDIB request, MDIB versioning, and general description of MDIB compression with http
+*** Event report subscriptions (timeouts, renewal requirements, etc.) – informal description of expectations; renewal already part of DPWS
+*** Event reports (guidelines which kind of reports to be used, missing report detection, timeouts, etc.) – general description of background and context
+*** Certificate handling– encryption mandatory, for 1.0 leave open how certificates are distributed
+** System Context Usage
+*** Pairing of devices and systems based on one or more system contexts (e.g. ensemble context, patient context, location context, etc.) by leveraging the principles as laid out in BPKP
+* *SDPi-R*  (medical data Reporting)
+** Vital signs parameter and wave data reporting (time alignment not part of 1.0)
+** Mapping from SDC to IHE DEC for data export to EMR - Semantic and syntax mapping
+* *SDPi-A*  (medical device Alerting)
+** Alert event reporting in the DIS context (no alarm delegation, just display)
+** Mapping from SDC to IHE ACM for alert event export to alarm manager  - Semantic and syntax mapping
+
+{empty} +
+
+=== SDPi Version: 1.1 (Detail)    [[sdpi_v_1.1_detail]]
+Incremental updates will be determined at the editorial completion of SDPi 1.0.
+
+Some https://confluence.hl7.org/x/0yPxB[Topics of Interest] are already marked as 1.1 or later.
+
+Additionally, two of the ISO/IEEE 11073-1070x Participant Key Purposes standards should be published by the end of 2022 and may be applied, namely:
+
+* 11073-10700  Base PKP (applies primarily to the SDPi-P profile)
+* 11073-10701  Metric PKP (applies primarily to the SDPi-R profile)
+
+{empty} +
+
+=== SDPi Version: 2.0 (Detail)  [[sdpi_v_2.0_detail]]
+The key use case based capabilities to be added in SDPi 2.0 will be determined after completion of the SDPi 1.0 supplement.  In general, though, the following capabilities are under consideration:
+
+* Silent ICU & Smart Alarming Support (including alert delegation & full DAS & cDAS)
+* Device-specific Use Cases (e.g., infusion pumps, ventilators, physiologic monitors, anesthesia workstations, etc.)
+* Basic External Control (SDPi-xC)
+* FHIR Gateway (for metrics)
+* Bidirectional Gateways (for bringing information into a SOMDS)
+These use cases and technical features will be evaluated by the Gemini SES+MDI program management "Roadmap" team.  For more information, contact mailto:Todd@ornet.org[Todd Cooper / Program Manager].
+
+== SDPi Editorial Team
+Development of any significant specification requires the active and focused involvement of a team of experts, and this is the case for SDPi!  In table below, the editorial roles for this project are described, along with the groups and individuals who are involved in each editorial function.  For a more detailed description of how these teams and communities coordinate their work within the Gemini SES+MDI program, see the related article:  https://github.com/IHE/sdpi-fhir/wiki/Program-Coordination-Co-Working-Spaces[_Gemini Program Coordination & Co-Working Spaces_].
+
+{empty} +
+
+NOTE: The individuals and focus area assignments in the following _<<table_editorial_roles_team>>_ table are _dynamic_ and indicate those currently working on the SDPi specification version.  For current (in the moment!) activities, including individual's assignments, see the detail in the sdpi-fhir github projects, as described in the article:  https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects[_Managing SDPi Development Using GitHub Projects_]. +
+{empty} +
+info (emails) are provided for specific individuals; however, for general questions please contact either mailto:Todd@ornet.org[Todd Cooper / Gemini SES+MDI program manager], or mailto:johnrhoads@johnrhoads.net[John Rhoads / IHE DEV Technical Program Manager].
+
+{empty} +
+
+[[table_editorial_roles_team]]
+.A  SDPi Editorial Roles & Team
+
+[%autowidth]
+[cols="^1,^1,^1,^1"]
+|===
+| Role | Description | Team | Focus Area
+
+.6+.^| Editor
+.6+.^| Creates AsciiDoc content for the specification and wiki articles | mailto:Todd@ornet.org[Todd Cooper] | SDPi TF (Overall + TF-0, TF-1 & TF-3)
+| mailto:David.Gregorczyk@draeger.com[David Gregorczyk] | SDPi TF-2
+| mailto:kenj.fuchs@gmail.com[Ken Fuchs] | SDPi TF-1 Appendix C: Use Cases
+| mailto:peter.kranich@philips.com[Peter Kranich] | SDPi Alerting
+| mailto:javier.espina@philips.com[Javier Espina] | SDPi (general)
+| mailto:johnrhoads@johnrhoads.net[John Rhoads] | IHE DEV Technical Program Manager
+
+.4+.^| Content Contributors
+.4+.^| Develop content that is edited into the SDPi TF; either in AsciiDoc, MS Word or other | Editors {plus} |
+ | mailto:Tobias.Klotz@draeger.com[Tobias Klotz] | General
+ | mailto:martin.kasparick@bbraun.com[Martin Kasparick] | Alerting, Device Specializations
+ | mailto:bjoern.andersen@draeger.com[Björn Andersen] | General
+
+
+.^| Subject Matter Experts (SME)
+.^| Resolve https://confluence.hl7.org/x/0yPxB[Topics of Interest]; Detailed content review; Specific subtasks
+.^| IHE-HL7 SDPi Community Participants |
+
+.^| Reviewers
+.^| General review of content | IHE-HL7 DEV WGs; https://ornet.org/en/#home[OR.NET];  Health Informatics (public) community |
+
+|===
+
+
+{empty} +
+{empty} +
+
