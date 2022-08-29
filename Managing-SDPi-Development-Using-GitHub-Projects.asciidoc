@@ -23,7 +23,7 @@ image::./images/SDPi-FHIR-Project-Tooling-Overview.png[ToI,500,,,align="center"]
 == Workflow Using Issues & Automation
 #TODO:  Chart how to use automation and github "issues" to manage tasks and updates to the SDPi specifications and other work products (e.g., documents)#
 
-=== Issue Creation
+=== Issue Creation  [[issue_creation]]
 For each Issue
 
 Note:  Issues are plan tasks that have no sub tasks
@@ -67,8 +67,29 @@ When work is ready to begin ...
 .  *Merge Updates / Close Issue*
 *** When this is complete, the Issue will move to the "Done" Column
 
+=== Issue Workflow: From "To do" to Closed & Merged
 
-== Workflow Using Milestones
+Once an issue is created (see <<issue_creation>> above), and developers are ready to begin actively working on the tasks, the following issue workflow should be followed:
+
+. Change Issue / Projects / status from "To do" to "In progress";
+. If necessary, manually move the related To Do item(s) to the "In progress" column on the project's kanban board
+. Create a branch for the issue (see the "Development" item on the items on the right)
+. FOR each Issue sub-task
+.. "Convert to issue" - highlight the task and select the radial button on the right
+.. Configure the new issue (which has the name of the task's text)
+.. Create a branch for this subtask issue
+. Work on branch(es) , changing issue status to "In progress"
+. Open one Pull Request (PR) per branch (main issue or subtask) once work is completed
+.. Change issue status to "Review in progress"
+.. Preform review process for each branch, approving each as completed
+. Merge each PR once the review and approval is completed
+. Close the issue - first for each task then for the main issue itself
+
+WARNING:  This process may be "tweaked" with more team experience, but it is a good starting point!
+
+{empty} +
+
+== Tracking Progress Against Milestones
 #TODO:  Craft how to use github milestones for the tracking of multi-issue coordination around major capabilities / updates.  See https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests[Using Labels and Milestones to Track Work...]#
 
 Note:  SmartSheet "Finish" milestones are at the task level where there are no further subtasks; some discretion should be applied!
@@ -76,5 +97,14 @@ Note:  SmartSheet "Finish" milestones are at the task level where there are no f
 ##<note %completion is in github not SmartSheet!>
 ##
 
+== "Bug" Fix Management via Labels
+
+In order to capture discrepancies or "bugs" with the SDPi specification and related artifacts / documentation, a special set of issues have been defined and can be associated with any Github Issue that is created.  Currently only two labels have been defined: "SDPi Spec Fix" and "SDPi Wiki Fix"; however, more may be added in the future, if finer level of distinction are needed.
+
+Taking this approach enables easy searching of existing "bugs" associated with Issues:  *_"https://github.com/IHE/sdpi-fhir/labels/<label name>"_*
+
+Of course, search filters can be created for repeated fix management tracking efforts.
+
+CAUTION:  Label naming conventions may change in the future.  For example, to remove spaces (use underlines instead) and only lower case characters.  This would make simple ad hoc searches using the example URL above much simpler to remember.  Just sayin' ...
 
 
