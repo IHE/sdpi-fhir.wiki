@@ -1,6 +1,6 @@
 = Program Coordination & Co-Working Spaces
 Todd Cooper <todd@ornet.org>
-0.1, 2022.09.09: AsciiDoc article / repo wiki
+0.1, 2022.08.09: AsciiDoc article / repo wiki
 :toc: right
 :icons: font
 

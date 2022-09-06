@@ -1,0 +1,68 @@
+= SDPi File Organization Scheme
+Todd Cooper <todd@ornet.org>
+0.1, 2022.09.06: AsciiDoc article / repo wiki
+:toc: right
+:icons: font
+
+== Considerations for Determining the SDPi Supplement File Organization
+
+In order to develop a consistent approach for organizing the SDPi Supplement files, various considerations were weighed, including:
+
+. Current approaches for other recently published IHE TF profiles and supplements (esp. from ITI)
+. Factoring in approaches for markdown-based sources, both that are a single "long" supplement file as well as profiles that are published using the FHIR IG Publisher (whether or not they are FHIR-based profiles)
+. Logical organization based on the SDPi subject matter / content
+. Required organization to support AsciiDoc multi-file specification (input content & output HTML) processing
+. Co-working facilitation (e.g., editors working in parallel on subsections of the specification, such as a gateway actor logic); See the wiki article:  https://github.com/IHE/sdpi-fhir/wiki/Program-Coordination-Co-Working-Spaces[Gemini Program Coordination & Co-Working Spaces]
+
+And more ... but that was a good starting-point list!
+
+After reviewing current IHE state-of-the-art, and given the previous Gemini SES+MDI program decision to use AsciiDoc (See wiki article https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content]), the team settled on the file organization and naming conventions detailed in the sections below.
+
+WARNING: The organization and conventions below are not "cast in stone" but they they do represent the starting point for driving to SDPi 1.0.  This article will be updated along the way as changes are identified.
+
+For more detail about the organization of content within the AsciiDoc files, see the wiki article:
+https://github.com/IHE/sdpi-fhir/wiki/IHE-TF-SDPi-Content-in-AsciiDoc[IHE Technical Framework / SDPi Content in AsciiDoc]
+
+== SDPi File Organization
+The following graphic details the general file structure for the SDPi supplement specification content:
+
+[#wiki-article-image-file-organization]
+.A SDPi File Organization
+image::./images/SDPi-File-Organization-Scheme.png[,500,,,align="center", reftext='{figure-caption} {counter:refnum}']
+
+As explained in the blue next to each folder,  C##OMPLETE DESCRIPTION HERE - DO NOT UNNECESSARILY DUPLICATE INFO ON THE GRAPHIC!!!##
+
+NOTE:  "volume0" may also be added if needed
+
+
+
+== File Naming Conventions
+
+For consistency, the following GENERAL file naming conventions shall apply:
+
+. *All Lowercase* (not _mixed_, not _all upper_)
+. *Dashes* (not _underscores_, not _periods_, etc.)  #WHAT ABOUT SECTION NUMBERS LIKE 3.8.2 BELOW?#
+. *No special characters* (ampersands, em dashes, plus signs, etc.)
+. *File extension* is *.adoc* (not _.asciidoc_)
+
+General filename format:  #??? use EBNF or just a simple non-programmer syntax?#
+
+```
+TFVolume = 'tf0' | 'tf1' | 'tf2' | 'tf3'
+FileType ::= 'clause' | 'listing' | 'figure' | 'table'
+FileContentName ::= /^[a-z0-9-]+$/
+SDPiFileName ::= [ TFVolume ] '-' ReferenceType '-' Name
+```
+
+For example,
+* tf1-ch-10-sdpi-p.adoc
+* tf1-ch-c-use-cases.adoc
+* tf2-ch-b-gateways.adoc
+* tf-2-dev-23.adoc
+* tf3-ch-3.8.2-biceps-content.adoc  #oops periods OK?!#
+
+TODO:  Add a table instead with file types (incl. /images) and examples of file names.
+
+
+
+{empty} +

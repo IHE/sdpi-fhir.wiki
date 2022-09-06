@@ -18,11 +18,11 @@ The following articles provide background rationale and guidance for the creatio
 * https://github.com/IHE/sdpi-fhir/wiki/SDPi-Editorial-Planning-and-Versions[SDPi Editorial Plan & Versions]
 * https://github.com/IHE/sdpi-fhir/wiki/Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content] +
 * https://github.com/IHE/sdpi-fhir/wiki/Managing-SDPi-Development-Using-GitHub-Projects[Managing SDPi Development Using GitHub Projects] +
-* SDPi file organization scheme +
-* IHE Technical Framework organization in AsciiDoc +
+* https://github.com/IHE/sdpi-fhir/wiki/SDPi-File-Organization-Scheme[SDPi File Organization Scheme] +
+* https://github.com/IHE/sdpi-fhir/wiki/IHE-TF-SDPi-Content-in-AsciiDoc[IHE Technical Framework / SDPi Content in AsciiDoc] +
 * Integrating resolved "Topics of Interest" into GitHub & SDPi Supplement +
 * Support for "Requirements Interoperability" +
-* Publishing content to HTML and PDF +
+* Publishing content to HTML and PDF (Note:  _PDF is no longer a target for IHE TF Publications_) +
 * Workflow:  Creation to Review to Publication +
 * ... +
 

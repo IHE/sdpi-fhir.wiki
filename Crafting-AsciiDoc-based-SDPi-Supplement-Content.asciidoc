@@ -177,8 +177,11 @@ ____
 
 == AsciiDoc Editorial Guidelines
 
-#TODO:  This section will capture specific guidelines for how to format common IHE TF content + RI in AsciiDoc
+Detailed guidelines and conventions for integration of IHE Technical Framework content, especially the SDPi supplement, into AsciiDoc files is addressed in the wiki article:
 
-[RED]#**QUESTION:  SHOULD THIS BE A SEPARATE ARTICLE?  OR CONTENT IN THE PROPOSED ARTICLES:  HE Technical Framework organization in AsciiDoc / Support for "Requirements Interoperability" ???**#
+[.text-center]
+https://github.com/IHE/sdpi-fhir/wiki/IHE-TF-SDPi-Content-in-AsciiDoc[IHE Technical Framework / SDPi Content in AsciiDoc] +
 
-== ...
+{empty} +
+
+
