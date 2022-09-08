@@ -46,7 +46,7 @@ Although step (1) indicated that next release planning will happen on a quarterl
 The following _<<table_version_planning_history>>_ table provides SDPi specification version planning and history information:
 
 [[table_version_planning_history]]
-.A  SDPi Version Planning & History
+.SDPi Version Planning & History
 
 [%autowidth]
 [cols="^1,^1,^1,<1,<1"]
@@ -166,7 +166,7 @@ info (emails) are provided for specific individuals; however, for general questi
 {empty} +
 
 [[table_editorial_roles_team]]
-.A  SDPi Editorial Roles & Team
+.SDPi Editorial Roles & Team
 
 [%autowidth]
 [cols="^1,^1,^1,^1"]
@@ -177,7 +177,7 @@ info (emails) are provided for specific individuals; however, for general questi
 .6+.^| Creates AsciiDoc content for the specification and wiki articles | mailto:Todd@ornet.org[Todd Cooper] | SDPi TF (Overall + TF-0, TF-1 & TF-3)
 | mailto:David.Gregorczyk@draeger.com[David Gregorczyk] | SDPi TF-2
 | mailto:kenj.fuchs@gmail.com[Ken Fuchs] | SDPi TF-1 Appendix C: Use Cases
-| mailto:peter.kranich@philips.com[Peter Kranich] | SDPi Alerting
+| mailto:peter.kranich@philips.com[Peter Kranich] | SDPi Alerting; V2 Gateways
 | mailto:javier.espina@philips.com[Javier Espina] | SDPi (general)
 | mailto:johnrhoads@johnrhoads.net[John Rhoads] | IHE DEV Technical Program Manager
 

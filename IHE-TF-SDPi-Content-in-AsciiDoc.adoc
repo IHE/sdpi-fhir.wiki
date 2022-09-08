@@ -8,13 +8,29 @@ Include:
 
 * Overview (article purpose & content)
 
+* Section Numbering & Naming Conventions
+Much of this is specified in the IHE template, but
+see "depth" and discontinuous section numbering issues
+
+Capture:  indicate section depth + offset using something like ...
+
+[#the-id,sdpi_num_offset=10] and
+
+[#the-id,sdpi_num_level=+1]  depth indicator
+
+Also factor in Figure and Table numbering:  section number + "-1" | "-2" ...
+
+
+
+
+
 * IHE TF UML Model
 
 Include something that shows the interrelationships between blocks of content.
 
 IMPORTANT: TBD - __Need to determine how to formalize these kinds of UML models; drawn in "Magicdraw", to PNG, to XMl rep of some sort (collapsable inclusion?), used for this doc + for SST database extraction / processing __
 
-* Mapping from UML to block content
+* Mapping from UML to AsciiDoc Block Content
 
 ** All special blocks should include a UML model for their content and be represented in the general TF UML model
 ** Classes represent blocks (including referenced classes)
