@@ -1,0 +1,18 @@
+= SDPi Editors' AsciiDoc Cheat Sheet
+0.1, 2022.09.08: AsciiDoc article / repo wiki
+:toc: right
+:icons: font
+
+== 'Sup with this "Cheat Sheet"?
+Though the article https://github.com/IHE/sdpi-fhir/wiki/IHE-TF-SDPi-Content-in-AsciiDoc[_IHE Technical Framework / SDPi Content in AsciiDoc_] covers AsciiDoc application to specific content needs of the SDPi supplement, for those who are just getting started with the language, figuring out where the basics (and advanced) usage is documented is ... challenging.
+
+This quick reference guide helps cover that space between the content conventions and the actual language.
+
+The document links are generally to https://docs.asciidoctor.org/asciidoc/latest/[_Asciidoctor Docs online documentation_].
+
+
+NOTE: The content for this article is first being developed within the sdpi-fhir repository to facilitate handy access and updates by SDPi content editors.  Once SDPi 1.0 is published, then that article content will be refactored and included here.  +
+{EMPTY} +
+For the article under development, see https://github.com/IHE/sdpi-fhir/tree/master/SDPi_Supplement/sdpi-article-asciidoc-cheat-sheet.adoc[SDPi Article:  SDPi AsciiDoc Cheat Sheet].
+
+{empty} +

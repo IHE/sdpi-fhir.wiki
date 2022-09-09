@@ -38,7 +38,9 @@ As explained in the blue next to each folder, the root folder in the Github repo
 
 *_sdp-fhir/SDPi_Supplement/_* +
 {empty} +
-It was decided to take this approach, namely collecting everything related to the SDPi supplement specification - from source content to support files to automation to generated output - as a subfolder in the existing repository since the development group is already familiar with and actively using the same program repository.  Alternatively, a specific repository could have been created solely for the profiles (e.g., ihe-sdpi or dev-sdpi), as is the general convention that has evolved within IHE; however, that convention evolved long after use of the repository for persisting everything related to the Gemini SES+MDI (SDC/SDPi+FHIR) program.  If necessary, given that everything needed to produce the supplement is contained in this repository subtree, it can be migrated in the future to a new repository without too much effort.
+It was decided to take this approach, namely collecting everything related to the SDPi supplement specification - from source content to support files to automation to generated output - as a subfolder in the existing repository since the development group is already familiar with and actively using the same program repository.
+
+Alternatively, a specific repository could have been created solely for the profiles (e.g., ihe-sdpi or dev-sdpi), as is the general convention that has evolved within IHE; however, that convention evolved long after use of the repository for persisting everything related to the Gemini SES+MDI (SDC/SDPi+FHIR) program.  If necessary, given that everything needed to produce the supplement is contained in this repository subtree, it can be migrated in the future to a new repository without too much effort.
 
 NOTE:  "volume0" may also be added if needed, as well as subfolders, as mentioned above
 
@@ -135,7 +137,7 @@ tf3-ch-8.3.2-ventilator.adoc
 .^| Content that is related to the supplement itself and will not be integrated into the final text TF.
 .^| sdpi-supplement-intro.adoc +
 sdpi-supplement-issues.adoc
-.^| #???# check name convention; could just have the introductory content in the top-level sdpi-supplement.adoc content.  Issues (opened/closed) should be in a separate file; the files would be in the root supplement directory
+.^| These files could be moved to a separate subfolder if they become too numerous.
 
 .^| *General IHE Intro*
 .^| Content that goes into the IHE TF-0 including actor descriptions, glossary entries, etc.
@@ -150,12 +152,13 @@ tf0-ch-d-glossary.adoc
 .^| tf1-ch-10-sdpi-figure-actors.png +
 tf1-ch-10-sdpi-figure-actors.puml +
 tf2-ch-a-mdpws-listing-msg-probe-1.xml
-.^| ##??? TBD ## a general format for each of these; note that in IHE TF's, Figures and Tables are identified based on the section that they are included in.  Of course, this implies that you cannot include the same graphic in multiple places - which isn't a bad thing.
+.^| These file names are aligned with the labeling that is associated with them in the supplement.  Note:  Figures and Tables are identified based on the section that they are included in, with dash numbers (-1, -2, -3) appended for multiple instances of the same type of element in the same section.  Of course, this implies that you cannot include the same graphic in multiple places - which isn't a bad thing.
 
-.^|
-.^|
-.^|
-.^|
+.^| Articles
+.^| Handy information for editors / content creators
+.^| sdpi-article-asciidoc-cheat-sheet.adoc +
+sdpi-article-ihe-tf-asciidoc-cookbook.adoc
+.^| These two example articles will eventually be published on the wiki; however, given the need to be able to quickly refer to and edit them in a branch by every content editor, housing the articles here first is ... handy!
 
 |===
 

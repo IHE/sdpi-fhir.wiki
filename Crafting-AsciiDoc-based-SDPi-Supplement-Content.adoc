@@ -54,11 +54,13 @@ To get started, there are some excellent resources, including:
 
 And of course, application/tool specific documentation ...
 
-== Toolchain:  Authoring AsciiDoc-based Content 
+== Toolchain:  Authoring AsciiDoc-based Content
 
 #TODO:  Capture (subsections) github  support + IntelliJ / AsciiDoctor / PlantUML etc.#
 
 Support for creating and publishing AsciiDoc-based content is extensive, including native support in the GitHub editor (simply change from the default "md" to "AsciiDoc").
+
+=== Authoring Using IntelliJ Platform
 
 The primary tool chain that is being used for the SDPi Supplement development is the following:
 
@@ -81,6 +83,19 @@ Other tools such as https://antora.org/[Antora] may be utilized in the future.
 
 Yes, there are some *AsciiDoc WYSIWYG tools available* ... good luck ... go for it!
 
+===  Integrating Github Coordination
+
+Once the basic platform is integrated, some github configuration is required in order to make a local clone of the sdpi-fhir repository, create a branch for your work, commit and push the local work to the remote (publicly accessible) repository and to generate pull requests.  The following steps provide general github integration support, assuming the IntelliJ platform and / or Git Desktop or other is installed and being used:
+
+. Github Account / Profile must be created; simply go to github.com and set up an account (free)
+. Add your github ID to the sdpi-fhir repository collaboration team (send a request to mailto:Todd@ornet.org[Todd Cooper] or mailto:David.Gregorczyk@draeger.com[David Gregorczyk]).
+. In IntelliJ, select the "Git::Manage Remotes..." menu item and select "{plus}" to open a local repository:
+.. URL for the main repo: https://github.com/IHE/sdpi-fhir
+.. URL for the repo wiki: https://github.com/IHE/sdpi-fhir.wiki.git
+. Follow the directions for cloning a local copy of the repository, creating or opening a branch, etc.;  first time configuration, will require you to authorize IntelliJ to access github as YOU!  And other fun stuff ...
+
+NOTE: If you are using other "git" tools on the same computer (Git Desktop or even "git" from a terminal shell), when you log into "git" from one application, it is effective across all the applications.  In other words, if a repository branch is selected in Github Desktop, then when you go to IntelliJ, that branch will be selected.  If you modify a file in IntelliJ, then when you go to Git Desktop, the change information will be displayed.  This is a very very good thing!!!
+
 == Workflow:  From Creation to Review to Publication
 Once the IntelliJ IDEA / AsciiDoctor Plugin installation is completed, the sdpi-fhir repo can be branched, fetched to the local drive, and opened (File->Open) for editing.  The workflow for SDPi supplement updates can be summarized as follows:
 
@@ -101,9 +116,10 @@ Once the DEV domain approves the specification for broader review, it will be pu
 * https://pandoc.org/index.html[Pandoc - universal document converter - home page]
 * https://github.com/IHE/publications/wiki/Authoring-long-form-Supplements-and-Whitepapers#detailed-publications-committee-process[IHE Publications / Detailed Publications Committee Process] includes the following command line for converting from markdown (gmf) to HTML:
 
-``
+....
 pandoc -r gfm --template=https://github.com/IHE/publications/wiki/ihe_template.html --metadata title="HIE-Whitepaper" --metadata path-prefix="../../" -w html -o index.html README.md
-``
+....
+
 [#_toolchain_repo_wiki_branching_and_editing]
 == Toolchain:  Repo Wiki Branching and Editing
 

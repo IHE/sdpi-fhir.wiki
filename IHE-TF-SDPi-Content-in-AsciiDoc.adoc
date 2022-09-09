@@ -1,68 +1,11 @@
 = IHE Technical Framework / SDPi Content in AsciiDoc
-0.1, 2022.09.06: AsciiDoc article / repo wiki
+0.1, 2022.09.09: AsciiDoc article / repo wiki
 :toc: right
 :icons: font
 
 
-Include:
-
-* Overview (article purpose & content)
-
-* Section Numbering & Naming Conventions
-Much of this is specified in the IHE template, but
-see "depth" and discontinuous section numbering issues
-
-Capture:  indicate section depth + offset using something like ...
-
-[#the-id,sdpi_num_offset=10] and
-
-[#the-id,sdpi_num_level=+1]  depth indicator
-
-Also factor in Figure and Table numbering:  section number + "-1" | "-2" ...
-
-
-
-
-
-* IHE TF UML Model
-
-Include something that shows the interrelationships between blocks of content.
-
-IMPORTANT: TBD - __Need to determine how to formalize these kinds of UML models; drawn in "Magicdraw", to PNG, to XMl rep of some sort (collapsable inclusion?), used for this doc + for SST database extraction / processing __
-
-* Mapping from UML to AsciiDoc Block Content
-
-** All special blocks should include a UML model for their content and be represented in the general TF UML model
-** Classes represent blocks (including referenced classes)
-** Class data elements represent block content
-** Contained classes represent nested block content that can have cardinality
-** ...
-
-* Reference Conventions (basic syntax, conventions)
-
-* Block basics
-* Block naming conventions
-* Block types
-
-** IHE TF Elements (with URI identifiers) - see UML Models
-
-*** Profile + Profile Option
-*** Actor + Actor Option + TF-0 Summary
-*** Transaction (TF-0 summary + TF-2 detail)
-*** Issues / Open & Closed (w/ ToI links & github Issue links)
-*** TF-0 Glossary - Term of Art
-*** BICEPS specification (e.g., XML for a specialization OR for a )
-*** ...
-
-** RI "link" blocks  (note: separate article proposed ... needed?)
-** Requirement blocks
-** SES blocks + subsections
-** Use Case (Gherkin structured + General Appx. C & profile specific) - see UML model
-
-NOTE:  Include UML model for each block type (per above)
-
-* Block "tagging regions" to omit all from production
-** See https://docs.asciidoctor.org/asciidoc/latest/directives/include-tagged-regions/#tagging-regions[AsciiDoc "Tagging regions" article] for conditional logic that can be used to include source content that is not passed through to the printed document
-** See https://docs.asciidoctor.org/asciidoc/latest/blocks/delimited/#nesting[AsciiDoc "Nesting blocks" article]
+NOTE: The content for this article is first being developed within the sdpi-fhir repository to facilitate handy access and updates by SDPi content editors.  Once SDPi 1.0 is published, then that article content will be refactored and included here.  +
+{EMPTY} +
+For the article under development, see https://github.com/IHE/sdpi-fhir/tree/master/SDPi_Supplement/sdpi-article-ihe-tf-asciidoc-cookbook.adoc[SDPi Article:  IHE TF AsciiDoc Cookbook].
 
 {empty} +
