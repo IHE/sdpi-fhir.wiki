@@ -1,10 +1,10 @@
 
 The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (DEV) Technical Framework (TF):
 
-. *SDPi-P* for *_Plug-and-trust Interoperability_* device-to-device across a Web Services infrastructure 
-. *SDPi-R* for *_Reporting_* content from devices, including physiological and therapeutic medical data
-. *SDPi-A* for *_Alerting_* support, notifying clinicians and other personally of advisories that require attention
-. *SDPixC* for *_External Control_* of devices which provide device-specific services (such as triggering a blood pressure reading)
+. *SDPi-P*  for *_Plug-and-trust Interoperability_* device-to-device across a Web Services infrastructure 
+. *SDPi-R*  for *_Reporting_* content from devices, including physiological and therapeutic medical data
+. *SDPi-A*  for *_Alerting_* support, notifying clinicians and other personally of advisories that require attention
+. *SDPi-xC* for *_External Control_* of devices which provide device-specific services (such as triggering a blood pressure reading)
 
 The relationship of these profiles to other "foundational" standards is illustrated by the following diagram:
 
