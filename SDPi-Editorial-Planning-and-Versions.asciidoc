@@ -130,6 +130,10 @@ See <<sdpi_v_2.0_detail>> for more information.
 ** Alert event reporting in the DIS context (no alarm delegation, just display)
 ** Mapping from SDC to IHE ACM for alert event export to alarm manager  - Semantic and syntax mapping
 
+* *Topics of Interest*
+** https://confluence.hl7.org/pages/viewpage.action?pageId=82912211#TopicsofInterest-TopicsontheTable[See those topics prioritized for SDPi 1.0]
+** NOTE:  Those prioritized for SDPi 1.x or later may be included if there is sufficient schedule and resources
+
 {empty} +
 
 === SDPi Version: 1.1 (Detail)    [[sdpi_v_1.1_detail]]
@@ -173,13 +177,14 @@ info (emails) are provided for specific individuals; however, for general questi
 |===
 | Role | Description | Team | Focus Area
 
-.6+.^| Editor
-.6+.^| Creates AsciiDoc content for the specification and wiki articles | mailto:Todd@ornet.org[Todd Cooper] | SDPi TF (Overall + TF-0, TF-1 & TF-3)
+.7+.^| Editor
+.7+.^| Creates AsciiDoc content for the specification and wiki articles | mailto:Todd@ornet.org[Todd Cooper] | SDPi TF (Overall + TF-0, TF-1 & TF-3)
 | mailto:David.Gregorczyk@draeger.com[David Gregorczyk] | SDPi TF-2
 | mailto:kenj.fuchs@gmail.com[Ken Fuchs] | SDPi TF-1 Appendix C: Use Cases
 | mailto:peter.kranich@philips.com[Peter Kranich] | SDPi Alerting; V2 Gateways
 | mailto:javier.espina@philips.com[Javier Espina] | SDPi (general)
 | mailto:johnrhoads@johnrhoads.net[John Rhoads] | IHE DEV Technical Program Manager
+| mailto:kathrinpia.riech@draeger.com[Kathrin Pia Reich] | SDPi Transaction Support
 
 .4+.^| Content Contributors
 .4+.^| Develop content that is edited into the SDPi TF; either in AsciiDoc, MS Word or other | Editors {plus} |
