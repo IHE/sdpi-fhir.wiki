@@ -26,6 +26,8 @@ Release versions have a major and a minor version number, which is allocated as 
 
 *Minor* - Corrections / fixes, Topics of Interest integration, _incremental_ scenario / technical capability support
 
+NOTE:  *Backwards Compatibility* -- For *_Minor_* revisions, backwards ("non-breaking") compatibility is ensured.  For *_Major_* revisions, breaking changes may be introduced, but only if absolutely necessary.
+
 As stated in the following section, major versions will generally be released annually.  Of course, Major versions also integrate those enhancements that might otherwise be in the next Minor update release.
 
 === Development Cycles
@@ -145,6 +147,7 @@ Additionally, two of the ISO/IEEE 11073-1070x Participant Key Purposes standards
 
 * 11073-10700  Base PKP (applies primarily to the SDPi-P profile)
 * 11073-10701  Metric PKP (applies primarily to the SDPi-R profile)
+* TF-1 Appendix B Standards Conformance support information (e.g., IEEE 11073 ICS Tables)
 
 {empty} +
 
